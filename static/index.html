@@ -425,56 +425,6 @@
                 </div>
             </div>
         </div>
-        </div>
-
-        <div id="tab-system" class="tab-content">
-            <div class="status-bar">
-                <h2 style="margin-bottom: 15px;" class="text-accent">💻 System Resources</h2>
-                <div class="status-grid">
-                    <div class="status-item">
-                        <div class="status-label">💾 Available Memory</div>
-                        <div class="status-value" id="status-memory">-- MB</div>
-                    </div>
-                    <div class="status-item">
-                        <div class="status-label">⚡ CPU Usage</div>
-                        <div class="status-value" id="status-cpu">--%</div>
-                    </div>
-                    <div class="status-item">
-                        <div class="status-label">🌡️ CPU Temperature</div>
-                        <div class="status-value" id="status-cpu-temp">--°C</div>
-                    </div>
-                    <div class="status-item">
-                        <div class="status-label">💿 Free Disk Space</div>
-                        <div class="status-value" id="status-disk-free">-- GB</div>
-                    </div>
-                    <div class="status-item">
-                        <div class="status-label">📊 Disk Used</div>
-                        <div class="status-value" id="status-disk-used">--%</div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="status-bar">
-                <div class="log-header">
-                    <h2 style="margin: 0;" class="text-accent">📋 Logs</h2>
-                    <div class="log-controls">
-                        <select id="log-lines" onchange="loadLogs()" style="padding: 5px 10px; border: 2px solid var(--input-border); border-radius: 5px; color: var(--input-text); background: var(--bg-input);">
-                            <option value="50">Last 50 lines</option>
-                            <option value="100" selected>Last 100 lines</option>
-                            <option value="200">Last 200 lines</option>
-                            <option value="500">Last 500 lines</option>
-                        </select>
-                        <button onclick="loadLogs()" class="btn-primary" style="padding: 5px 15px;">🔄 Refresh</button>
-                    </div>
-                </div>
-                <div id="log-viewer" class="log-viewer">
-                    Loading logs...
-                </div>
-            </div>
-
-        </div>
-    </div>
-
     <section class="bin-calendar-panel" id="bin-calendar-panel" aria-labelledby="bin-calendar-heading">
         <div class="bin-panel-heading">
             <div>
@@ -569,6 +519,56 @@
             </fieldset>
         </form>
     </section>
+
+        </div>
+
+        <div id="tab-system" class="tab-content">
+            <div class="status-bar">
+                <h2 style="margin-bottom: 15px;" class="text-accent">💻 System Resources</h2>
+                <div class="status-grid">
+                    <div class="status-item">
+                        <div class="status-label">💾 Available Memory</div>
+                        <div class="status-value" id="status-memory">-- MB</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-label">⚡ CPU Usage</div>
+                        <div class="status-value" id="status-cpu">--%</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-label">🌡️ CPU Temperature</div>
+                        <div class="status-value" id="status-cpu-temp">--°C</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-label">💿 Free Disk Space</div>
+                        <div class="status-value" id="status-disk-free">-- GB</div>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-label">📊 Disk Used</div>
+                        <div class="status-value" id="status-disk-used">--%</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-bar">
+                <div class="log-header">
+                    <h2 style="margin: 0;" class="text-accent">📋 Logs</h2>
+                    <div class="log-controls">
+                        <select id="log-lines" onchange="loadLogs()" style="padding: 5px 10px; border: 2px solid var(--input-border); border-radius: 5px; color: var(--input-text); background: var(--bg-input);">
+                            <option value="50">Last 50 lines</option>
+                            <option value="100" selected>Last 100 lines</option>
+                            <option value="200">Last 200 lines</option>
+                            <option value="500">Last 500 lines</option>
+                        </select>
+                        <button onclick="loadLogs()" class="btn-primary" style="padding: 5px 15px;">🔄 Refresh</button>
+                    </div>
+                </div>
+                <div id="log-viewer" class="log-viewer">
+                    Loading logs...
+                </div>
+            </div>
+
+        </div>
+    </div>
 
     <!-- Shutdown Confirmation Modal -->
     <div id="shutdownModal" class="modal">
